@@ -43,6 +43,7 @@ Playlists:
 |---|---|---|
 | 08 | [Action rules in depth](https://youtu.be/XwEdENzpafk) | [start + finished](module-3-writing-rules/08-action-rules) |
 | 09 | [Decision tables](https://youtu.be/JT_oPQGEEWI) | [start + finished](module-3-writing-rules/09-decision-tables) |
+| 10 | [Ruleflows](https://youtu.be/LPenYQ-OZ8U) | [start + finished](module-3-writing-rules/10-ruleflows) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
