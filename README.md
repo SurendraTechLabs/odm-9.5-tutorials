@@ -52,6 +52,7 @@ Playlists:
 | # | Video | Lab files |
 |---|---|---|
 | 12 | [How the engine chooses rules](https://youtu.be/RnVPyabdtGA) | [start + finished](module-4-engine-and-trusted-rules/12-engine-execution) |
+| 13 | [Debugging rules](https://youtu.be/xnQVlgAsQS8) | [start + finished](module-4-engine-and-trusted-rules/13-debugging) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
