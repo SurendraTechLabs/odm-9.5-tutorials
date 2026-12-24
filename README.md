@@ -7,6 +7,7 @@ Playlists:
 - Module 1, Foundations: https://www.youtube.com/playlist?list=PLaZN7YaqNENo
 - Module 2, The model and the words: https://www.youtube.com/playlist?list=PLKu7HsLaA57Y
 - Module 3, Writing rules: https://www.youtube.com/playlist?list=PLBQH55X7ZZbI
+- Module 4, The engine, and rules you can trust: https://www.youtube.com/playlist?list=PLf9jy3zl94xw
 
 ## How to use a lab
 1. Set up your lab first (video 3): IBM ODM for Developers 9.5 in Docker, and Eclipse with Rule Designer 9.5.
@@ -45,6 +46,12 @@ Playlists:
 | 09 | [Decision tables](https://youtu.be/JT_oPQGEEWI) | [start + finished](module-3-writing-rules/09-decision-tables) |
 | 10 | [Ruleflows](https://youtu.be/LPenYQ-OZ8U) | [start + finished](module-3-writing-rules/10-ruleflows) |
 | 11 | [Functions, technical rules, and old decision trees](https://youtu.be/fXVmcnAKadc) | [start + finished](module-3-writing-rules/11-functions-technical-rules) |
+
+### Module 4: The engine, and rules you can trust
+
+| # | Video | Lab files |
+|---|---|---|
+| 12 | [How the engine chooses rules](https://youtu.be/RnVPyabdtGA) | [start + finished](module-4-engine-and-trusted-rules/12-engine-execution) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
