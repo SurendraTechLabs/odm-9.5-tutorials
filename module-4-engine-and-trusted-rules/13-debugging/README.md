@@ -1,5 +1,7 @@
 # Video 13: Debugging rules
 
+Video: https://youtu.be/xnQVlgAsQS8
+
 - `loan-lab-13-start.zip`: import this to follow along. It has three planted mistakes.
 - `loan-lab-13-finished.zip`: all three mistakes are fixed.
 
