@@ -1,0 +1,51 @@
+# IBM ODM 9.5 Tutorials: lab files
+
+Lab files for the YouTube course **IBM ODM 9.5 Tutorials** on the Surendra Tech Labs channel: from your first business rule to complete decision services, with a hands-on lab in most videos.
+
+Playlists:
+- Full course, in order: https://www.youtube.com/playlist?list=PLZemptEGt6s8
+- Module 1, Foundations: https://www.youtube.com/playlist?list=PLaZN7YaqNENo
+- Module 2, The model and the words: https://www.youtube.com/playlist?list=PLKu7HsLaA57Y
+- Module 3, Writing rules: https://www.youtube.com/playlist?list=PLBQH55X7ZZbI
+
+## How to use a lab
+1. Set up your lab first (video 3): IBM ODM for Developers 9.5 in Docker, and Eclipse with Rule Designer 9.5.
+2. Download the **start** zip of the video, and in Eclipse use File > Import > Existing Projects into Workspace > Select archive file.
+3. Follow the video, then try the "your turn" challenge.
+4. The **finished** zip has one solution.
+
+## Videos
+
+| # | Video | Lab files |
+|---|---|---|
+| 00 | [Course overview](https://youtu.be/2cx6OouHj8A) | - |
+
+### Module 1: Foundations
+
+| # | Video | Lab files |
+|---|---|---|
+| 01 | [What is ODM?](https://youtu.be/Se9wORhxMUk) | - |
+| 02 | [Architecture and main components](https://youtu.be/FEwY65HHRwg) | - |
+| 03 | [Lab setup (Docker and Rule Designer)](https://youtu.be/HqJ-jQ7MNFg) | [commands](module-1-foundations/03-lab-setup) |
+| 04 | [Your first rule project](https://youtu.be/mVImefT2-9w) | [loan-lab.zip](module-1-foundations/04-first-rule-project) |
+
+### Module 2: The model and the words
+
+| # | Video | Lab files |
+|---|---|---|
+| 05 | [Inside the rule model](https://youtu.be/W-IqhTQdaD8) | [start + finished](module-2-model-and-words/05-rule-model) |
+| 06 | [Domains: lists of allowed values](https://youtu.be/ggwq45zxgDg) | [start + finished + Excel file](module-2-model-and-words/06-domains) |
+| 07 | [Changing the model safely](https://youtu.be/LvuxOZeisFQ) | [start + finished](module-2-model-and-words/07-model-changes) |
+
+### Module 3: Writing rules
+
+| # | Video | Lab files |
+|---|---|---|
+| 08 | [Action rules in depth](https://youtu.be/XwEdENzpafk) | [start + finished](module-3-writing-rules/08-action-rules) |
+| 09 | [Decision tables](https://youtu.be/JT_oPQGEEWI) | [start + finished](module-3-writing-rules/09-decision-tables) |
+
+## Notes
+- License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
+- These projects contain only small example Java classes and rule files written for this course. They contain no IBM software.
+- You need your own copy of IBM ODM. The ODM for Developers Docker image is for development use only; read IBM's licence terms (LICENSE=view) before you accept them.
+- IBM, ODM and Operational Decision Manager are trademarks of IBM. This course is independent and not endorsed by IBM.
