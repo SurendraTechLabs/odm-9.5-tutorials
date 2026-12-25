@@ -1,5 +1,7 @@
 # Video 16: Publish to Decision Center
 
+Video: https://youtu.be/p3k70V9oO_4
+
 - `loan-lab-16-start.zip`: import this into Rule Designer 9.5 to follow along. It is the finished loan policy project from video 15.
 
 ## In the video
