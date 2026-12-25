@@ -1,5 +1,7 @@
 # Video 18: Branches, snapshots and merging
 
+Video: https://youtu.be/FA3O4QB7e0M
+
 - `loan-lab-18-start.zip`: the state after video 17 (car loans up to 60,000, education up to 40,000, large car loans 5.7 %). You only need it if you did not follow video 17. Import it into Rule Designer 9.5 and publish it to Decision Center.
 - `loan-lab-18-finished.zip`: `main` at the end of this video (car 70,000, education 45,000, large car loans 5.5 %).
 - `loan-lab-18-solution.zip`: `main` after "Your turn".
