@@ -1,5 +1,7 @@
 # Video 15: From a policy document to a decision service
 
+Video: https://youtu.be/KevS2470rhU
+
 - `loan-policy.pdf`: the policy (two pages) and the amendment for "Your turn" (last page). The bank is invented.
 - `loan-lab-15-start.zip`: import this to follow along. It has the model, the vocabulary and 33 run configurations, but no rules.
 - `loan-lab-15-finished.zip`: the complete project of the video, with the repaired debt rule.
