@@ -1,5 +1,7 @@
 # Video 14: Queries and rule analysis
 
+Video: https://youtu.be/WA6gKuSlMvY
+
 - `loan-lab-14-start.zip`: import this to follow along. It has four planted mistakes, and the `queries` folder is empty.
 - `loan-lab-14-finished.zip`: the three queries of the video plus "uses the type", and all four mistakes are repaired.
 
