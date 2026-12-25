@@ -64,6 +64,7 @@ Playlists:
 | 16 | [Publish to Decision Center](https://youtu.be/p3k70V9oO_4) | [start](module-5-decision-center/16-publish-decision-center) |
 | 17 | [Writing rules in the browser](https://youtu.be/DffNPUK2m6k) | [start + finished + solution](module-5-decision-center/17-business-console-authoring) |
 | 18 | [Branches, snapshots and merging](https://youtu.be/FA3O4QB7e0M) | [start + finished + solution](module-5-decision-center/18-branches-snapshots) |
+| 19 | [Users, roles and permissions](https://youtu.be/it57AQE0V-s) | [steps + answer, no project file](module-5-decision-center/19-users-permissions) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
