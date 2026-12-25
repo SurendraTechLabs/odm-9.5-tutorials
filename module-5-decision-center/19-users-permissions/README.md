@@ -1,5 +1,7 @@
 # Video 19: Users, roles and permissions
 
+Video: https://youtu.be/it57AQE0V-s
+
 This video changes settings in Decision Center only, and no rule. So there is no new project file. Use your project from video 18, or publish `loan-lab-18-finished.zip` from the folder of video 18.
 
 ## In the video
