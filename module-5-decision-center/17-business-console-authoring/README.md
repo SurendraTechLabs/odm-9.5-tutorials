@@ -1,5 +1,7 @@
 # Video 17: Writing rules in the browser
 
+Video: https://youtu.be/DffNPUK2m6k
+
 - `loan-lab-17-start.zip`: the state after video 16 (minimum income 25,000). You only need it if you did not follow video 16. Import it into Rule Designer 9.5 and publish it to Decision Center.
 - `loan-lab-17-finished.zip`: the state after this video (minimum income 20,000, education rate 2.5).
 - `loan-lab-17-solution.zip`: the finished project with a solution for "Your turn".
