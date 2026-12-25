@@ -62,6 +62,7 @@ Playlists:
 | # | Video | Lab files |
 |---|---|---|
 | 16 | [Publish to Decision Center](https://youtu.be/p3k70V9oO_4) | [start](module-5-decision-center/16-publish-decision-center) |
+| 17 | [Writing rules in the browser](https://youtu.be/DffNPUK2m6k) | [start + finished + solution](module-5-decision-center/17-business-console-authoring) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
