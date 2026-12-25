@@ -8,6 +8,7 @@ Playlists:
 - Module 2, The model and the words: https://www.youtube.com/playlist?list=PLKu7HsLaA57Y
 - Module 3, Writing rules: https://www.youtube.com/playlist?list=PLBQH55X7ZZbI
 - Module 4, The engine, and rules you can trust: https://www.youtube.com/playlist?list=PLf9jy3zl94xw
+- Module 5, Decision Center, where the business works: https://www.youtube.com/playlist?list=PLAax3P3huBls
 
 ## How to use a lab
 1. Set up your lab first (video 3): IBM ODM for Developers 9.5 in Docker, and Eclipse with Rule Designer 9.5.
@@ -55,6 +56,12 @@ Playlists:
 | 13 | [Debugging rules](https://youtu.be/xnQVlgAsQS8) | [start + finished](module-4-engine-and-trusted-rules/13-debugging) |
 | 14 | [Queries and rule analysis](https://youtu.be/WA6gKuSlMvY) | [start + finished](module-4-engine-and-trusted-rules/14-queries-analysis) |
 | 15 | [Project: from a policy document to a decision service](https://youtu.be/KevS2470rhU) | [start + finished + amendment](module-4-engine-and-trusted-rules/15-project-loan-policy) |
+
+### Module 5: Decision Center, where the business works
+
+| # | Video | Lab files |
+|---|---|---|
+| 16 | [Publish to Decision Center](https://youtu.be/p3k70V9oO_4) | [start](module-5-decision-center/16-publish-decision-center) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
