@@ -1,5 +1,7 @@
 # Video 23: Deploy, RuleApps and versions
 
+Video: https://youtu.be/Z24MsjsTXQk
+
 - `loan-lab-23-start.zip`: the start project. The rules are those of video 21, the limit for car loans is 80,000. New: the Java classes have an empty constructor and a setter for every field, because the server needs them to read a request in JSON.
 
 ## Before you start
