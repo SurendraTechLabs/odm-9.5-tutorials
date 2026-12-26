@@ -69,6 +69,12 @@ Playlists:
 | 21 | [Testing with Excel](https://youtu.be/BSFpxuwaOlU) | [start + finished + Excel files](module-5-decision-center/21-testing-scenarios) |
 | 22 | [Simulation](https://youtu.be/cH1yM1nNvqc) | [400 requests + results](module-5-decision-center/22-simulation) |
 
+### Module 6: Deploy and connect
+
+| # | Video | Lab files |
+|---|---|---|
+| 23 | [Deploy: RuleApps and versions](https://youtu.be/Z24MsjsTXQk) | [start + requests + results](module-6-deploy-and-connect/23-deploy-ruleapps) |
+
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
 - These projects contain only small example Java classes and rule files written for this course. They contain no IBM software.
