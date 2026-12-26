@@ -67,6 +67,7 @@ Playlists:
 | 19 | [Users, roles and permissions](https://youtu.be/it57AQE0V-s) | [steps + answer, no project file](module-5-decision-center/19-users-permissions) |
 | 20 | [Governance, releases and approval](https://youtu.be/lU9eno3RIPo) | [finished + solution](module-5-decision-center/20-governance-releases) |
 | 21 | [Testing with Excel](https://youtu.be/BSFpxuwaOlU) | [start + finished + Excel files](module-5-decision-center/21-testing-scenarios) |
+| 22 | [Simulation](https://youtu.be/cH1yM1nNvqc) | [400 requests + results](module-5-decision-center/22-simulation) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
