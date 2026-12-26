@@ -1,5 +1,7 @@
 # Video 22: Simulation
 
+Video: https://youtu.be/cH1yM1nNvqc
+
 What happens if the limit for car loans goes from 80,000 to 100,000? Four hundred requests give the answer.
 
 - `simulation loans.xlsx`: 400 invented requests in the format of Decision Center, without expected results.
