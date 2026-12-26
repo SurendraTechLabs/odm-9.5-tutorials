@@ -1,5 +1,7 @@
 # Video 20: Governance, releases and approval
 
+Video: https://youtu.be/lU9eno3RIPo
+
 - Start: your project from video 18 or 19, or `loan-lab-18-finished.zip` from the folder of video 18.
 - `loan-lab-20-finished.zip`: the rules of the release "Spring 2027" (car loans up to 80,000, and a review for requests from India above 100,000).
 - `loan-lab-20-solution.zip`: the rules after "Your turn", release "Summer 2027" (personal loans up to 90,000).
