@@ -1,5 +1,7 @@
 # Video 25: Call your decisions with REST
 
+Video: https://youtu.be/q2g2bvZY_Bw
+
 No new project. This lab uses the server as it is at the end of [video 23](../23-deploy-ruleapps): the RuleApp `loan_app` with the ruleset `check_loan` 1.0 (enabled, car limit 80,000) and 1.1 (disabled).
 
 You need Windows PowerShell. All commands were run with version 5.1.
