@@ -1,5 +1,7 @@
 # Video 24: Inside the Rule Execution Server
 
+Video: https://youtu.be/nwuU6Be3HMM
+
 No new project. This lab uses the server as it is at the end of [video 23](../23-deploy-ruleapps): the RuleApp `loan_app` with the ruleset `check_loan` 1.0 (enabled) and 1.1 (disabled).
 
 Console: `http://localhost:9060/res`, sign in as an administrator.
