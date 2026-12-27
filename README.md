@@ -76,6 +76,7 @@ Playlists:
 |---|---|---|
 | 23 | [Deploy: RuleApps and versions](https://youtu.be/Z24MsjsTXQk) | [start + requests + results](module-6-deploy-and-connect/23-deploy-ruleapps) |
 | 24 | [Inside the Rule Execution Server](https://youtu.be/nwuU6Be3HMM) | [requests + table of mistakes, no project file](module-6-deploy-and-connect/24-res-console) |
+| 25 | [Call your decisions with REST](https://youtu.be/q2g2bvZY_Bw) | [commands + table of mistakes, no project file](module-6-deploy-and-connect/25-rest-api) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
