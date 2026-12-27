@@ -9,6 +9,7 @@ Playlists:
 - Module 3, Writing rules: https://www.youtube.com/playlist?list=PLBQH55X7ZZbI
 - Module 4, The engine, and rules you can trust: https://www.youtube.com/playlist?list=PLf9jy3zl94xw
 - Module 5, Decision Center, where the business works: https://www.youtube.com/playlist?list=PLAax3P3huBls
+- Module 6, Deploy and connect: https://www.youtube.com/playlist?list=PLDtODcEKE2R8
 
 ## How to use a lab
 1. Set up your lab first (video 3): IBM ODM for Developers 9.5 in Docker, and Eclipse with Rule Designer 9.5.
@@ -74,6 +75,7 @@ Playlists:
 | # | Video | Lab files |
 |---|---|---|
 | 23 | [Deploy: RuleApps and versions](https://youtu.be/Z24MsjsTXQk) | [start + requests + results](module-6-deploy-and-connect/23-deploy-ruleapps) |
+| 24 | [Inside the Rule Execution Server](https://youtu.be/nwuU6Be3HMM) | [requests + table of mistakes, no project file](module-6-deploy-and-connect/24-res-console) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
