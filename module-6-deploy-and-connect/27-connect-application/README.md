@@ -1,5 +1,7 @@
 # Video 27: Connect a real application
 
+Video: https://youtu.be/9YV8qFLicys
+
 A small website for loans. The page shows a form, the application asks ODM, and ODM decides. There is no rule of the bank in the application.
 
 | File | What it does |
