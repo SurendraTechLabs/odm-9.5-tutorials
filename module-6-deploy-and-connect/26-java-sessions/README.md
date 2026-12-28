@@ -1,5 +1,7 @@
 # Video 26: Java clients and sessions
 
+Video: https://youtu.be/ejT_fxjvcXo
+
 Small Java programs that take the rules of [video 23](../23-deploy-ruleapps) inside and ask them directly, without REST.
 
 | File | What it shows |
