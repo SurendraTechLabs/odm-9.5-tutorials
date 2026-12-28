@@ -1,0 +1,34 @@
+# name | type | amount | income | country | debts (u unpaid, p paid) | approved | rate | fee | output | policy points in the reasons
+01 below the smallest amount | Personal | 999 | 90000 | DE |  | n | 0 | 0 | Rejected | 1.1
+02 smallest amount | Personal | 1000 | 90000 | DE |  | y | 9.4 | 60 | Approved at 9.4 %, fee 60 | 
+03 largest amount | Home | 2000000 | 900000 | DE |  | y | 3.1 | 1200 | A person must review this loan / Approved at 3.1 %, fee 1200 | 
+04 above the largest amount | Home | 2000001 | 900000 | DE |  | n | 0 | 0 | Rejected | 1.1
+05 income one below | Car | 10000 | 19999 | DE |  | n | 0 | 0 | Rejected | 1.2
+06 lowest income car in Germany | Car | 10000 | 20000 | DE |  | y | 6.2 | 120 | Approved at 6.2 %, fee 120 | 
+07 car exactly the limit France | Car | 60000 | 90000 | FR |  | y | 5.7 | 180 | Approved at 5.7 %, fee 180 | 
+08 car one above | Car | 60001 | 90000 | FR |  | n | 0 | 0 | Rejected | 1.3
+09 education exactly the limit | Education | 40000 | 30000 | IN |  | y | 2.7 | 0 | Approved at 2.7 %, fee 0 | 
+10 education one above | Education | 40001 | 90000 | IN |  | n | 0 | 0 | Rejected | 1.3
+11 personal limit and one income | Personal | 75000 | 75000 | US |  | y | 8.1 | 60 | Approved at 8.1 %, fee 60 | 
+12 personal one above the limit | Personal | 75001 | 100000 | US |  | n | 0 | 0 | Rejected | 1.3
+13 personal one above the income | Personal | 45001 | 45000 | DE |  | n | 0 | 0 | Rejected | 1.6
+14 debt exactly 40 % | Personal | 14999 | 100000 | US | 40000u | y | 9.4 | 60 | Approved at 9.4 %, fee 60 | 
+15 debt one above 40 % | Personal | 14999 | 100000 | US | 40001u | n | 0 | 0 | Rejected | 1.4
+16 two unpaid debts | Home | 100000 | 90000 | DE | 100u,100u | y | 3.6 | 600 | Approved at 3.6 %, fee 600 | 
+17 three unpaid debts | Home | 100000 | 90000 | DE | 100u,100u,100u | n | 0 | 0 | Rejected | 1.5
+18 home one below 150000 | Home | 149999 | 300000 | DE |  | y | 3.6 | 600 | Approved at 3.6 %, fee 600 | 
+19 home 150000 | Home | 150000 | 300000 | DE |  | y | 3.3 | 600 | Approved at 3.3 %, fee 600 | 
+20 home one below 400000 | Home | 399999 | 300000 | DE |  | y | 3.3 | 600 | Approved at 3.3 %, fee 600 | 
+21 home 400000 | Home | 400000 | 300000 | DE |  | y | 3.3 | 1200 | Approved at 3.3 %, fee 1200 | 
+22 home one below 600000 | Home | 599999 | 300000 | DE |  | y | 3.3 | 1200 | Approved at 3.3 %, fee 1200 | 
+23 home 600000 | Home | 600000 | 300000 | DE |  | y | 3.1 | 1200 | Approved at 3.1 %, fee 1200 | 
+24 car one below 25000 India | Car | 24999 | 90000 | IN |  | y | 6.2 | 150 | Approved at 6.2 %, fee 150 | 
+25 car 25000 United States | Car | 25000 | 90000 | US |  | y | 5.7 | 150 | Approved at 5.7 %, fee 150 | 
+26 personal 15000 | Personal | 15000 | 90000 | DE |  | y | 8.1 | 60 | Approved at 8.1 %, fee 60 | 
+27 750000 no review | Home | 750000 | 300000 | DE |  | y | 3.1 | 1200 | Approved at 3.1 %, fee 1200 | 
+28 one above 750000 review | Home | 750001 | 300000 | DE |  | y | 3.1 | 1200 | A person must review this loan / Approved at 3.1 %, fee 1200 | 
+29 one unpaid debt of 50000 | Home | 100000 | 200000 | DE | 50000u | y | 3.6 | 600 | Approved at 3.6 %, fee 600 | 
+30 one unpaid debt of 50001 review | Home | 100000 | 200000 | DE | 50001u | y | 3.6 | 600 | A person must review this loan / Approved at 3.6 %, fee 600 | 
+31 old big debt paid back | Home | 100000 | 100000 | DE | 60000p | y | 3.6 | 600 | Approved at 3.6 %, fee 600 | 
+32 two reasons | Car | 70000 | 10000 | DE |  | n | 0 | 0 | Rejected | 1.2 1.3
+33 enormous unpaid debt | Home | 100000 | 100000 | DE | 22000000u | n | 0 | 0 | Rejected | 1.4
