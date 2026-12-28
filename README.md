@@ -78,6 +78,7 @@ Playlists:
 | 24 | [Inside the Rule Execution Server](https://youtu.be/nwuU6Be3HMM) | [requests + table of mistakes, no project file](module-6-deploy-and-connect/24-res-console) |
 | 25 | [Call your decisions with REST](https://youtu.be/q2g2bvZY_Bw) | [commands + table of mistakes, no project file](module-6-deploy-and-connect/25-rest-api) |
 | 26 | [Java clients and sessions](https://youtu.be/ejT_fxjvcXo) | [Java programs + test customers](module-6-deploy-and-connect/26-java-sessions) |
+| 27 | [Connect a real application](https://youtu.be/9YV8qFLicys) | [website + solution](module-6-deploy-and-connect/27-connect-application) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
