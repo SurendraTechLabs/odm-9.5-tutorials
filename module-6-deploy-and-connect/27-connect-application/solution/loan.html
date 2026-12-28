@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Lakeside Bank: ask for a loan</title>
+<style>
+body{font:20px/1.5 Segoe UI,Arial,sans-serif;color:#1F2A37;background:#F1F5F9;margin:0}
+main{max-width:980px;margin:36px auto;display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:0 20px}
+h1{grid-column:1/-1;margin:0;font-size:32px}
+form,#answer{background:#fff;border:1px solid #CBD5E1;border-radius:14px;padding:24px}
+label{display:block;font-weight:600;margin-top:12px}
+input,select{width:100%;box-sizing:border-box;font:inherit;padding:8px 10px;border:1px solid #94A3B8;border-radius:8px;background:#fff}
+button{margin-top:20px;width:100%;font:600 20px Segoe UI,Arial;padding:12px;border:0;border-radius:8px;background:#185FA5;color:#fff;cursor:pointer}
+#answer h2{margin-top:0}.yes{border-color:#15803D}.yes h2{color:#15803D}.no{border-color:#B91C1C}.no h2{color:#B91C1C}.wait{border-color:#B45309}.wait h2{color:#B45309}
+#answer p{overflow-wrap:anywhere}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<h1>Lakeside Bank: ask for a loan</h1>
+<form id="form">
+<label for="name">Name</label><input id="name" name="name" value="Bruno" required>
+<label for="type">What for?</label><select id="type" name="type"><option>Car</option><option>Home</option><option>Education</option><option>Personal</option></select>
+<label for="amount">Amount</label><input id="amount" name="amount" type="number" min="0" value="60000" required>
+<label for="income">Yearly income</label><input id="income" name="income" type="number" min="0" value="90000" required>
+<label for="country">Country</label><select id="country" name="country"><option value="FR">France</option><option value="DE">Germany</option><option value="IN">India</option><option value="US">United States</option></select>
+<label for="debt1">Unpaid debt 1 (0 = none)</label><input id="debt1" name="debt1" type="number" min="0" value="0" required>
+<label for="debt2">Unpaid debt 2 (0 = none)</label><input id="debt2" name="debt2" type="number" min="0" value="0" required>
+<label for="debt3">Unpaid debt 3 (0 = none)</label><input id="debt3" name="debt3" type="number" min="0" value="0" required>
+<button>Ask</button>
+</form>
+<section id="answer" aria-live="polite"><h2>Your answer</h2><p>Fill in the form, and click Ask.</p></section>
+</main>
+<script>
+const box = document.getElementById("answer");
+function show(css, title, lines) {
+  box.className = css; box.replaceChildren();
+  const h = document.createElement("h2"); h.textContent = title; box.append(h);
+  for (const t of lines) { const p = document.createElement("p"); p.textContent = t; box.append(p); }
+}
+document.getElementById("form").onsubmit = async e => {
+  e.preventDefault();
+  try {
+    const r = await fetch("/ask", { method: "POST", body: new URLSearchParams(new FormData(e.target)) });
+    const a = await r.json();
+    if (!a.theLoan) return show("wait", "No decision yet", [a.problem || "Please try again later."]);
+    const l = a.theLoan, id = "Decision number: " + a.__DecisionID__;
+    if (l.approved) show("yes", "Approved", ["Interest rate: " + l.rate + " %", "Fee: " + l.fee, id]);
+    else show("no", "Rejected", [...l.reasons, id]);
+  } catch { show("wait", "No decision yet", ["The application does not answer."]); }
+};
+</script>
+</body></html>
