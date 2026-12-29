@@ -1,0 +1,8 @@
+{
+  "__DecisionID__": "anna-1",
+  "__TraceFilter__": {"infoExecutionEvents": true, "infoOutputString": true},
+  "theLoan": {
+    "type": "Home", "amount": 200000,
+    "borrower": {"name": "Anna", "annualIncome": 90000, "country": "DE", "debts": []}
+  }
+}
