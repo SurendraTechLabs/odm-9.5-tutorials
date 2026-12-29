@@ -10,6 +10,7 @@ Playlists:
 - Module 4, The engine, and rules you can trust: https://www.youtube.com/playlist?list=PLf9jy3zl94xw
 - Module 5, Decision Center, where the business works: https://www.youtube.com/playlist?list=PLAax3P3huBls
 - Module 6, Deploy and connect: https://www.youtube.com/playlist?list=PLDtODcEKE2R8
+- Module 7, Run it like a professional: https://www.youtube.com/playlist?list=PLTbmBvOfH33o
 
 ## How to use a lab
 1. Set up your lab first (video 3): IBM ODM for Developers 9.5 in Docker, and Eclipse with Rule Designer 9.5.
@@ -80,6 +81,12 @@ Playlists:
 | 26 | [Java clients and sessions](https://youtu.be/ejT_fxjvcXo) | [Java programs + test customers](module-6-deploy-and-connect/26-java-sessions) |
 | 27 | [Connect a real application](https://youtu.be/9YV8qFLicys) | [website + solution](module-6-deploy-and-connect/27-connect-application) |
 | 28 | [Why was it rejected? The decision trace](https://youtu.be/pNIcmni3Kzk) | [questions + Java client + website + solution](module-6-deploy-and-connect/28-decision-trace) |
+
+### Module 7: Run it like a professional
+
+| # | Video | Lab files |
+|---|---|---|
+| 29 | [Rules in Git, builds without Eclipse](https://youtu.be/TY53MgBJsNc) | [project + build file + solution](module-7-professional/29-rules-in-git) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
