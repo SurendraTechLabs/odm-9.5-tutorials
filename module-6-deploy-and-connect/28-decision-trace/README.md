@@ -1,5 +1,7 @@
 # Video 28: Why was it rejected? The decision trace
 
+Video: https://youtu.be/pNIcmni3Kzk
+
 A decision explains itself: which version of the rules answered, which steps the engine took, and which rules fired. In JSON, in XML and in Java, and a small archive that finds a decision again.
 
 | Folder | What is in it |
