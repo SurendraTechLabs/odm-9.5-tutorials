@@ -1,5 +1,7 @@
 # Video 29: Rules in Git, builds without Eclipse
 
+Video: https://youtu.be/TY53MgBJsNc
+
 Put a rule project into Git, see who changed a limit, build the RuleApp with one command, build an old state again, and solve a conflict.
 
 | File | What it is |
