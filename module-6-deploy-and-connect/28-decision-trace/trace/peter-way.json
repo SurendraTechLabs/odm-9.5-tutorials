@@ -1,0 +1,8 @@
+{
+  "__DecisionID__": "peter-2",
+  "__TraceFilter__": {"infoExecutionEvents": true},
+  "theLoan": {
+    "type": "Home", "amount": 800000,
+    "borrower": {"name": "Peter", "annualIncome": 150000, "country": "US", "debts": [{"amount": 51000, "settled": false}]}
+  }
+}

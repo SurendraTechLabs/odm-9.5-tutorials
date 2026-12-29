@@ -1,0 +1,8 @@
+{
+  "__DecisionID__": "bruno-2",
+  "__TraceFilter__": {"infoRulesFird": true},
+  "theLoan": {
+    "type": "Car", "amount": 60000,
+    "borrower": {"name": "Bruno", "annualIncome": 90000, "country": "FR", "debts": []}
+  }
+}

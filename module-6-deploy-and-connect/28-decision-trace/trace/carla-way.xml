@@ -1,0 +1,16 @@
+<par:Request xmlns:par="http://www.ibm.com/rules/decisionservice/Loan_app/Check_loan/param"
+             xmlns:trac="http://www.ibm.com/rules/decisionservice/tracefilter">
+  <par:DecisionID>carla-3</par:DecisionID>
+  <trac:decisionTraceFilter>
+    <trac:executionEvents>true</trac:executionEvents>
+  </trac:decisionTraceFilter>
+  <par:theLoan>
+    <amount>80001</amount>
+    <borrower>
+      <annualIncome>15000</annualIncome>
+      <country>FR</country>
+      <name>Carla</name>
+    </borrower>
+    <type>Car</type>
+  </par:theLoan>
+</par:Request>
