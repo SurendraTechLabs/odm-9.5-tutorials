@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.brl:ActionRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.brl="http://ilog.rules.studio/model/brl.ecore">
+  <name>1-2 income</name>
+  <uuid>2095e4bf-788d-4dea-8ca3-90bc8547d0e8</uuid>
+  <locale>en_US</locale>
+  <definition><![CDATA[definitions
+    set 'borrower' to the borrower of 'the loan' ;
+if
+    the yearly income of 'borrower' is less than 18,000
+then
+    reject 'the loan' because "1.2: the yearly income is below 18,000" ;]]></definition>
+</ilog.rules.studio.model.brl:ActionRule>
