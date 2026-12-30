@@ -1,5 +1,7 @@
 # Video 30: One command builds, tests and deploys
 
+Video: https://youtu.be/ZcO50de2-PA
+
 One command file checks Git, builds the RuleApp, asks 36 test questions, deploys, and asks the server the same questions again. It stops at the first problem.
 
 | File | What it is |
