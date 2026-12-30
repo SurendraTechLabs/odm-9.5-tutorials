@@ -1,0 +1,7 @@
+{
+  "__TraceFilter__": {"infoRulesFired": true, "infoRulesetProperties": true},
+  "theLoan": {
+    "type": "Car", "amount": 115000,
+    "borrower": {"name": "Eva", "annualIncome": 90000, "country": "FR", "debts": []}
+  }
+}
