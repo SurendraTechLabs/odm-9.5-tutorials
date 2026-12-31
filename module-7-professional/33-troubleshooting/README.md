@@ -1,5 +1,7 @@
 # Video 33: The troubleshooting clinic
 
+Video: https://youtu.be/vxMc1xLNxZo
+
 Seven broken ODM systems. Every one gives you a message, or a wrong answer, and you find the reason.
 
 | File | What it is |
