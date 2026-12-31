@@ -1,5 +1,7 @@
 # Video 31: ODM is slow. Is it the rules?
 
+Video: https://youtu.be/DK1JAOyT7ds
+
 Measure your decisions, add a harmless-looking rule that calls a slow system, fill the pool of the server, make the pool bigger, and find the real repair.
 
 | File | What it is |
