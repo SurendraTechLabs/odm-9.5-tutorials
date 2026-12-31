@@ -90,6 +90,7 @@ Playlists:
 | 30 | [One command builds, tests and deploys](https://youtu.be/ZcO50de2-PA) | [project + pipeline + solution](module-7-professional/30-pipeline) |
 | 31 | [ODM is slow. Is it the rules?](https://youtu.be/DK1JAOyT7ds) | [load test + slow rule + repair + solution](module-7-professional/31-performance) |
 | 32 | [Two servers, one database](https://youtu.be/QmKjAS-W-Wc) | [two servers + PostgreSQL + solution](module-7-professional/32-production) |
+| 33 | [The troubleshooting clinic](https://youtu.be/vxMc1xLNxZo) | [seven broken systems + solutions](module-7-professional/33-troubleshooting) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
