@@ -1,0 +1,44 @@
+# Two ODM servers, one database. For learning only: the image is IBM's developer edition.
+name: odm-production-lab
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: odmdb
+      POSTGRES_USER: odm
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Please make the file .env first}
+    volumes: ["odm-data:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U odm -d odmdb"]
+      interval: 3s
+      retries: 20
+
+  odm1: &odm
+    image: icr.io/cpopen/odm-k8s/odm:9.5
+    environment:
+      LICENSE: accept
+      DB_TYPE: postgresql
+      DB_SERVER_NAME: db
+      DB_PORT_NUMBER: "5432"
+      DB_NAME: odmdb
+      DB_USER: odm
+      DB_PASSWORD: ${DB_PASSWORD}
+      USERS_PASSWORD: ${USERS_PASSWORD}
+    ports: ["9061:9060", "9461:9453"]
+    depends_on:
+      db: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "bash", "/lab/healthy.sh"]
+      interval: 5s
+      retries: 60
+    volumes: ["./healthy.sh:/lab/healthy.sh:ro", "./connect.sh:/lab/connect.sh:ro"]
+
+  odm2:
+    <<: *odm
+    ports: ["9062:9060", "9462:9453"]
+    depends_on:
+      odm1: { condition: service_healthy }
+
+volumes:
+  odm-data:
