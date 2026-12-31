@@ -1,5 +1,7 @@
 # Video 32: Two servers, one database
 
+Video: https://youtu.be/QmKjAS-W-Wc
+
 Start two ODM servers with one PostgreSQL database, see how two servers give two different answers, and repair it.
 
 | File | What it is |
