@@ -1,0 +1,8 @@
+# Used together with compose.yaml: one console (on odm1) tells both servers about new rules.
+services:
+  odm1:
+    entrypoint: ["sh", "/lab/connect.sh"]
+  odm2:
+    entrypoint: ["sh", "/lab/connect.sh"]
+  odm3:
+    entrypoint: ["sh", "/lab/connect.sh"]
