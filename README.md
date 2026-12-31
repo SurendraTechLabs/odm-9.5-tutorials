@@ -88,6 +88,7 @@ Playlists:
 |---|---|---|
 | 29 | [Rules in Git, builds without Eclipse](https://youtu.be/TY53MgBJsNc) | [project + build file + solution](module-7-professional/29-rules-in-git) |
 | 30 | [One command builds, tests and deploys](https://youtu.be/ZcO50de2-PA) | [project + pipeline + solution](module-7-professional/30-pipeline) |
+| 31 | [ODM is slow. Is it the rules?](https://youtu.be/DK1JAOyT7ds) | [load test + slow rule + repair + solution](module-7-professional/31-performance) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
