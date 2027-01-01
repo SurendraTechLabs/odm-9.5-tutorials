@@ -1,5 +1,7 @@
 # Video 35: The AI writes the first draft, we check it
 
+Video: https://youtu.be/j-hKMLT20T0
+
 A bank changes its credit policy. An AI writes the first draft of the rules, and we check it: with tests, with a tool of IBM, and by reading.
 
 | File | What it is |
