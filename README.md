@@ -106,6 +106,7 @@ Playlists:
 | # | Video | Lab files |
 |---|---|---|
 | 36 | [Project 2: a car insurance from an empty folder, part 1](https://youtu.be/-kXvN9Rmvxs) | [tariff + 29 tests + project + solution](module-9-hero/36-insurance-1) |
+| 37 | [Project 2: from our computer to the customer, part 2](https://youtu.be/GEjX4c_TShQ) | [letter + project + helper program + web page + solution](module-9-hero/37-insurance-2) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
