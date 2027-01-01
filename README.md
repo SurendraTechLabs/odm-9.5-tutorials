@@ -98,6 +98,7 @@ Playlists:
 | # | Video | Lab files |
 |---|---|---|
 | 34 | [An AI assistant asks ODM instead of guessing](https://youtu.be/awEWmantx1U) | [MCP server setup + test script + rules + solution](module-8-ai/34-ai-agents) |
+| 35 | [The AI writes the first draft, we check it](https://youtu.be/j-hKMLT20T0) | [two questions + AI drafts + tests + solution](module-8-ai/35-ai-drafts) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
