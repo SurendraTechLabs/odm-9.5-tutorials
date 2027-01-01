@@ -1,5 +1,7 @@
 # Video 36: Project 2, a car insurance from an empty folder (part 1)
 
+Video: https://youtu.be/-kXvN9Rmvxs
+
 One page with a tariff, and an empty folder. You build the whole decision service: model, words, rules, tables and ruleflow. The company is invented.
 
 | File | What it is |
