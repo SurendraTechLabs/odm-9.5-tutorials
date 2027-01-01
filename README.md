@@ -109,6 +109,7 @@ Playlists:
 | 37 | [Project 2: from our computer to the customer, part 2](https://youtu.be/GEjX4c_TShQ) | [letter + project + helper program + web page + solution](module-9-hero/37-insurance-2) |
 | 38 | [Best practices: a project that nobody wants to touch](https://youtu.be/jjWHfn2sYo8) | [old project + every step + solution](module-9-hero/38-best-practices) |
 | 39 | [ODM and its neighbors: DMN, ADS, BAW, which tool for which job](https://youtu.be/DbU6phiuNto) | [the tariff as DMN model + small engine + decision list](module-9-hero/39-odm-neighbors) |
+| 40 | [What is new in ODM 9.6, how to upgrade, and your next steps](https://youtu.be/6eADtJtFAi4) | [two small programs + 2,000 questions + every step](module-9-hero/40-odm-96) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
