@@ -1,5 +1,7 @@
 # Video 37: Project 2, from our computer to the customer (part 2)
 
+Video: https://youtu.be/GEjX4c_TShQ
+
 The department changes the tariff in the browser, a second person approves it, and a web page shows the new price. A small program helps the owner: it tests every change, and it deploys only a complete release. The company is invented.
 
 | File | What it is |
