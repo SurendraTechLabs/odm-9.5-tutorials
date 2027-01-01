@@ -1,0 +1,2 @@
+{ "name": "car-tariff-dmn", "private": true, "type": "module",
+  "dependencies": { "dmn-moddle": "12.3.0", "feelin": "8.10.1" } }

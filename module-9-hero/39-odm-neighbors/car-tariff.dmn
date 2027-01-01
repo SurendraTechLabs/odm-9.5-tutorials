@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" xmlns:dmndi="https://www.omg.org/spec/DMN/20191111/DMNDI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" xmlns:di="http://www.omg.org/spec/DMN/20180521/DI/" id="car_tariff" name="Car tariff" namespace="https://harbor-insurance.example/car-tariff">
+  <inputData id="car" name="Car"><variable id="car_v" name="Car"/></inputData>
+  <inputData id="driver" name="Driver"><variable id="driver_v" name="Driver"/></inputData>
+  <decision id="no_offer" name="No offer because">
+    <variable id="no_offer_v" name="No offer because"/>
+    <informationRequirement id="need_1"><requiredInput href="#car"/></informationRequirement>
+    <informationRequirement id="need_2"><requiredInput href="#driver"/></informationRequirement>
+    <decisionTable id="no_offer_t" hitPolicy="COLLECT">
+      <input id="in_3" label="age"><inputExpression id="ie_4" typeRef="number"><text>Driver.age</text></inputExpression></input>
+      <input id="in_5" label="accidents"><inputExpression id="ie_6" typeRef="number"><text>Driver.accidents</text></inputExpression></input>
+      <input id="in_7" label="value of the car"><inputExpression id="ie_8" typeRef="number"><text>Car.value</text></inputExpression></input>
+      <output id="out_9" label="point" name="point" typeRef="string"/>
+      <rule id="rule_10"><inputEntry id="c_11"><text>&lt; 18</text></inputEntry><inputEntry id="c_12"><text>-</text></inputEntry><inputEntry id="c_13"><text>-</text></inputEntry><outputEntry id="r_14"><text>"1.1"</text></outputEntry></rule>
+      <rule id="rule_15"><inputEntry id="c_16"><text>-</text></inputEntry><inputEntry id="c_17"><text>&gt; 3</text></inputEntry><inputEntry id="c_18"><text>-</text></inputEntry><outputEntry id="r_19"><text>"1.2"</text></outputEntry></rule>
+      <rule id="rule_20"><inputEntry id="c_21"><text>-</text></inputEntry><inputEntry id="c_22"><text>-</text></inputEntry><inputEntry id="c_23"><text>&gt; 150000</text></inputEntry><outputEntry id="r_24"><text>"1.3"</text></outputEntry></rule>
+    </decisionTable>
+  </decision>
+  <decision id="base_price" name="Base price">
+    <variable id="base_price_v" name="Base price"/>
+    <informationRequirement id="need_25"><requiredInput href="#car"/></informationRequirement>
+    <decisionTable id="base_price_t" hitPolicy="UNIQUE">
+      <input id="in_26" label="value of the car"><inputExpression id="ie_27" typeRef="number"><text>Car.value</text></inputExpression></input>
+      <output id="out_28" label="base price" name="base price" typeRef="number"/>
+      <rule id="rule_29"><inputEntry id="c_30"><text>&lt; 10000</text></inputEntry><outputEntry id="r_31"><text>300</text></outputEntry></rule>
+      <rule id="rule_32"><inputEntry id="c_33"><text>[10000..30000)</text></inputEntry><outputEntry id="r_34"><text>450</text></outputEntry></rule>
+      <rule id="rule_35"><inputEntry id="c_36"><text>[30000..60000)</text></inputEntry><outputEntry id="r_37"><text>700</text></outputEntry></rule>
+      <rule id="rule_38"><inputEntry id="c_39"><text>&gt;= 60000</text></inputEntry><outputEntry id="r_40"><text>1200</text></outputEntry></rule>
+    </decisionTable>
+  </decision>
+  <decision id="changes" name="Changes">
+    <variable id="changes_v" name="Changes"/>
+    <informationRequirement id="need_41"><requiredInput href="#car"/></informationRequirement>
+    <informationRequirement id="need_42"><requiredInput href="#driver"/></informationRequirement>
+    <decisionTable id="changes_t" hitPolicy="COLLECT">
+      <input id="in_43" label="age"><inputExpression id="ie_44" typeRef="number"><text>Driver.age</text></inputExpression></input>
+      <input id="in_45" label="accidents"><inputExpression id="ie_46" typeRef="number"><text>Driver.accidents</text></inputExpression></input>
+      <input id="in_47" label="years with a licence"><inputExpression id="ie_48" typeRef="number"><text>Driver.licence</text></inputExpression></input>
+      <input id="in_49" label="electric"><inputExpression id="ie_50" typeRef="boolean"><text>Car.electric</text></inputExpression></input>
+      <output id="out_51" label="point" name="point" typeRef="string"/>
+      <output id="out_52" label="percent" name="percent" typeRef="number"/>
+      <rule id="rule_53"><inputEntry id="c_54"><text>&lt; 25</text></inputEntry><inputEntry id="c_55"><text>-</text></inputEntry><inputEntry id="c_56"><text>-</text></inputEntry><inputEntry id="c_57"><text>-</text></inputEntry><outputEntry id="r_58"><text>"3.1"</text></outputEntry><outputEntry id="r_59"><text>50</text></outputEntry></rule>
+      <rule id="rule_60"><inputEntry id="c_61"><text>-</text></inputEntry><inputEntry id="c_62"><text>1</text></inputEntry><inputEntry id="c_63"><text>-</text></inputEntry><inputEntry id="c_64"><text>-</text></inputEntry><outputEntry id="r_65"><text>"3.2"</text></outputEntry><outputEntry id="r_66"><text>20</text></outputEntry></rule>
+      <rule id="rule_67"><inputEntry id="c_68"><text>-</text></inputEntry><inputEntry id="c_69"><text>2</text></inputEntry><inputEntry id="c_70"><text>-</text></inputEntry><inputEntry id="c_71"><text>-</text></inputEntry><outputEntry id="r_72"><text>"3.2"</text></outputEntry><outputEntry id="r_73"><text>45</text></outputEntry></rule>
+      <rule id="rule_74"><inputEntry id="c_75"><text>-</text></inputEntry><inputEntry id="c_76"><text>3</text></inputEntry><inputEntry id="c_77"><text>-</text></inputEntry><inputEntry id="c_78"><text>-</text></inputEntry><outputEntry id="r_79"><text>"3.2"</text></outputEntry><outputEntry id="r_80"><text>80</text></outputEntry></rule>
+      <rule id="rule_81"><inputEntry id="c_82"><text>-</text></inputEntry><inputEntry id="c_83"><text>-</text></inputEntry><inputEntry id="c_84"><text>&lt; 2</text></inputEntry><inputEntry id="c_85"><text>-</text></inputEntry><outputEntry id="r_86"><text>"3.3"</text></outputEntry><outputEntry id="r_87"><text>20</text></outputEntry></rule>
+      <rule id="rule_88"><inputEntry id="c_89"><text>-</text></inputEntry><inputEntry id="c_90"><text>0</text></inputEntry><inputEntry id="c_91"><text>&gt;= 10</text></inputEntry><inputEntry id="c_92"><text>-</text></inputEntry><outputEntry id="r_93"><text>"3.4"</text></outputEntry><outputEntry id="r_94"><text>-15</text></outputEntry></rule>
+      <rule id="rule_95"><inputEntry id="c_96"><text>-</text></inputEntry><inputEntry id="c_97"><text>-</text></inputEntry><inputEntry id="c_98"><text>-</text></inputEntry><inputEntry id="c_99"><text>true</text></inputEntry><outputEntry id="r_100"><text>"3.5"</text></outputEntry><outputEntry id="r_101"><text>-10</text></outputEntry></rule>
+    </decisionTable>
+  </decision>
+  <decision id="percent" name="Percent">
+    <variable id="percent_v" name="Percent" typeRef="number"/>
+    <informationRequirement id="need_102"><requiredDecision href="#changes"/></informationRequirement>
+    <literalExpression id="percent_x"><text>sum(append(Changes[percent &gt; 0].percent, 0)) + max(-20, sum(append(Changes[percent &lt; 0].percent, 0)))</text></literalExpression>
+  </decision>
+  <decision id="price" name="Price">
+    <variable id="price_v" name="Price" typeRef="number"/>
+    <informationRequirement id="need_103"><requiredDecision href="#no_offer"/></informationRequirement>
+    <informationRequirement id="need_104"><requiredDecision href="#base_price"/></informationRequirement>
+    <informationRequirement id="need_105"><requiredDecision href="#percent"/></informationRequirement>
+    <literalExpression id="price_x"><text>if count(No offer because) &gt; 0 then 0 else max(250, round half up(Base price * (100 + Percent) / 100, 0))</text></literalExpression>
+  </decision>
+  <dmndi:DMNDI>
+    <dmndi:DMNDiagram id="diagram">
+      <dmndi:DMNShape id="price_s" dmnElementRef="price"><dc:Bounds x="430" y="40" width="190" height="70"/></dmndi:DMNShape>
+      <dmndi:DMNShape id="no_offer_s" dmnElementRef="no_offer"><dc:Bounds x="90" y="180" width="190" height="70"/></dmndi:DMNShape>
+      <dmndi:DMNShape id="base_price_s" dmnElementRef="base_price"><dc:Bounds x="330" y="180" width="190" height="70"/></dmndi:DMNShape>
+      <dmndi:DMNShape id="percent_s" dmnElementRef="percent"><dc:Bounds x="620" y="180" width="190" height="70"/></dmndi:DMNShape>
+      <dmndi:DMNShape id="changes_s" dmnElementRef="changes"><dc:Bounds x="620" y="310" width="190" height="70"/></dmndi:DMNShape>
+      <dmndi:DMNShape id="car_s" dmnElementRef="car"><dc:Bounds x="330" y="440" width="140" height="50"/></dmndi:DMNShape>
+      <dmndi:DMNShape id="driver_s" dmnElementRef="driver"><dc:Bounds x="640" y="440" width="140" height="50"/></dmndi:DMNShape>
+      <dmndi:DMNEdge id="need_1_e" dmnElementRef="need_1"><di:waypoint x="400" y="440"/><di:waypoint x="185" y="250"/></dmndi:DMNEdge>
+      <dmndi:DMNEdge id="need_2_e" dmnElementRef="need_2"><di:waypoint x="710" y="440"/><di:waypoint x="185" y="250"/></dmndi:DMNEdge>
+      <dmndi:DMNEdge id="need_25_e" dmnElementRef="need_25"><di:waypoint x="400" y="440"/><di:waypoint x="425" y="250"/></dmndi:DMNEdge>
+      <dmndi:DMNEdge id="need_41_e" dmnElementRef="need_41"><di:waypoint x="400" y="440"/><di:waypoint x="715" y="380"/></dmndi:DMNEdge>
+      <dmndi:DMNEdge id="need_42_e" dmnElementRef="need_42"><di:waypoint x="710" y="440"/><di:waypoint x="715" y="380"/></dmndi:DMNEdge>
+      <dmndi:DMNEdge id="need_102_e" dmnElementRef="need_102"><di:waypoint x="715" y="310"/><di:waypoint x="715" y="250"/></dmndi:DMNEdge>
+      <dmndi:DMNEdge id="need_103_e" dmnElementRef="need_103"><di:waypoint x="185" y="180"/><di:waypoint x="525" y="110"/></dmndi:DMNEdge>
+      <dmndi:DMNEdge id="need_104_e" dmnElementRef="need_104"><di:waypoint x="425" y="180"/><di:waypoint x="525" y="110"/></dmndi:DMNEdge>
+      <dmndi:DMNEdge id="need_105_e" dmnElementRef="need_105"><di:waypoint x="715" y="180"/><di:waypoint x="525" y="110"/></dmndi:DMNEdge>
+    </dmndi:DMNDiagram>
+  </dmndi:DMNDI>
+</definitions>
