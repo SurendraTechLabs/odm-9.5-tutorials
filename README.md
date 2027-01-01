@@ -108,6 +108,7 @@ Playlists:
 | 36 | [Project 2: a car insurance from an empty folder, part 1](https://youtu.be/-kXvN9Rmvxs) | [tariff + 29 tests + project + solution](module-9-hero/36-insurance-1) |
 | 37 | [Project 2: from our computer to the customer, part 2](https://youtu.be/GEjX4c_TShQ) | [letter + project + helper program + web page + solution](module-9-hero/37-insurance-2) |
 | 38 | [Best practices: a project that nobody wants to touch](https://youtu.be/jjWHfn2sYo8) | [old project + every step + solution](module-9-hero/38-best-practices) |
+| 39 | [ODM and its neighbors: DMN, ADS, BAW, which tool for which job](https://youtu.be/DbU6phiuNto) | [the tariff as DMN model + small engine + decision list](module-9-hero/39-odm-neighbors) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
