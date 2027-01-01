@@ -1,0 +1,7 @@
+definitions
+    set 'driver' to the driver of 'the request' ;
+if
+    the age of 'driver' is older than 75
+then
+    change the price of 'the offer' by 25 percent
+    because "3.6 driver older than 75" ;
