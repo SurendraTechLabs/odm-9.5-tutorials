@@ -1,5 +1,7 @@
 # Video 40: what is new in ODM 9.6, and your next steps
 
+Video: https://youtu.be/6eADtJtFAi4
+
 The car insurance of [video 37](../37-insurance-2) on a second server with ODM 9.6, and a small program that writes a rule into Decision Center. The company is invented.
 
 | File | What it is |
