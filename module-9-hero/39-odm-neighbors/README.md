@@ -1,5 +1,7 @@
 # Video 39: ODM and its neighbors, which tool for which job
 
+Video: https://youtu.be/DbU6phiuNto
+
 DMN, ADS, BAW and ODM: what is what? This folder has the car tariff of [video 36](../36-insurance-1) as a DMN model, and a very small engine that runs it, without ODM. The company is invented.
 
 | File | What it is |
