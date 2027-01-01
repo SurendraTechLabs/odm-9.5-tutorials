@@ -1,5 +1,7 @@
 # Video 38: Best practices, a project that nobody wants to touch
 
+Video: https://youtu.be/jjWHfn2sYo8
+
 An old project with the car tariff of video 36. All prices are right, but the names are bad, the order is hidden in priorities, and some numbers are hidden in Java. You clean it up in seven steps, and no customer notices it.
 
 | File | What it is |
