@@ -11,6 +11,7 @@ Playlists:
 - Module 5, Decision Center, where the business works: https://www.youtube.com/playlist?list=PLAax3P3huBls
 - Module 6, Deploy and connect: https://www.youtube.com/playlist?list=PLDtODcEKE2R8
 - Module 7, Run it like a professional: https://www.youtube.com/playlist?list=PLTbmBvOfH33o
+- Module 8, ODM and AI: https://www.youtube.com/playlist?list=PLewkjmIR-PTc
 
 ## How to use a lab
 1. Set up your lab first (video 3): IBM ODM for Developers 9.5 in Docker, and Eclipse with Rule Designer 9.5.
@@ -91,6 +92,12 @@ Playlists:
 | 31 | [ODM is slow. Is it the rules?](https://youtu.be/DK1JAOyT7ds) | [load test + slow rule + repair + solution](module-7-professional/31-performance) |
 | 32 | [Two servers, one database](https://youtu.be/QmKjAS-W-Wc) | [two servers + PostgreSQL + solution](module-7-professional/32-production) |
 | 33 | [The troubleshooting clinic](https://youtu.be/vxMc1xLNxZo) | [seven broken systems + solutions](module-7-professional/33-troubleshooting) |
+
+## Module 8: ODM and AI
+
+| # | Video | Lab files |
+|---|---|---|
+| 34 | [An AI assistant asks ODM instead of guessing](https://youtu.be/awEWmantx1U) | [MCP server setup + test script + rules + solution](module-8-ai/34-ai-agents) |
 
 ## Notes
 - License: MIT (see LICENSE) for the course files in this repository. It does not cover IBM ODM itself.
