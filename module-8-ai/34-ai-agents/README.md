@@ -1,5 +1,7 @@
 # Video 34: An AI assistant asks ODM instead of guessing
 
+Video: https://youtu.be/awEWmantx1U
+
 An AI assistant talks with the customer, and your ODM rules decide. The connection is IBM's open source MCP server for ODM.
 
 | File | What it is |
